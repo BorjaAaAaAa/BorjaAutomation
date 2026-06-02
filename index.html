@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BorjaAutomation | Automatización Industrial</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="sidebar">
+    <div class="sidebar-brand">BorjaAutomation</div>
+
+    <ul class="sidebar-menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#buscar">Buscar</a></li>
+      <li><a href="#quienes">Quiénes somos</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+
+    <button id="modoBtn" class="btn btn-outline-light btn-sm mt-3 w-100" type="button">
+      Modo oscuro
+    </button>
+  </nav>
+
+  <div class="content-wrapper">
+
+    <header id="inicio" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-6">
+            <p class="texto-superior">Industria 4.0 · Robótica · PLC · SCADA</p>
+
+            <h1>BorjaAutomation</h1>
+
+            <p class="lead">
+              Empresa ficticia dedicada a la automatización industrial, robótica,
+              programación de PLC, sistemas SCADA, sensores IoT y soluciones para fábricas inteligentes.
+            </p>
+
+            <div class="d-flex gap-3 flex-wrap">
+              <a href="#productos" class="btn btn-warning btn-lg fw-bold">Ver productos</a>
+              <a href="#contacto" class="btn btn-outline-light btn-lg">Pedir presupuesto</a>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="imagen-hero">
+              <img 
+                src="https://images.unsplash.com/photo-1516192518150-0d8fee5425e3?auto=format&fit=crop&w=900&q=80" 
+                alt="Robot industrial trabajando en una línea automatizada"
+                class="img-fluid rounded-4 shadow">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <section id="buscar" class="section-padding bg-soft">
+      <div class="container">
+
+        <div class="text-center mb-5">
+          <span class="section-label">Menú de búsqueda</span>
+          <h2>Busca lo que más te gusta</h2>
+          <p class="text-muted">
+            Puedes buscar servicios, productos o proyectos de BorjaAutomation.
+          </p>
+        </div>
+
+        <div class="buscador-box">
+          <div class="row g-3">
+
+            <div class="col-md-6">
+              <label for="buscador" class="form-label">Buscar por palabra</label>
+              <input 
+                type="text" 
+                id="buscador" 
+                class="form-control" 
+                placeholder="Ejemplo: robot, PLC, SCADA, IoT...">
+            </div>
+
+            <div class="col-md-4">
+              <label for="categoria" class="form-label">Categoría</label>
+              <select id="categoria" class="form-select">
+                <option value="todos">Todo</option>
+                <option value="servicio">Servicios</option>
+                <option value="producto">Productos</option>
+                <option value="proyecto">Proyectos</option>
+              </select>
+            </div>
+
+            <div class="col-md-2 d-flex align-items-end">
+              <button id="limpiarBusqueda" class="btn btn-primary w-100" type="button">
+                Limpiar
+              </button>
+            </div>
+
+          </div>
+
+          <p id="resultadoBusqueda" class="resultado-busqueda mt-4 mb-0">
+            Mostrando todos los resultados.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="quienes" class="section-padding">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-6">
+            <img 
+              src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=80" 
+              alt="Equipo técnico revisando maquinaria industrial robotizada"
+              class="img-fluid rounded-4 shadow">
+          </div>
+
+          <div class="col-lg-6">
+            <span class="section-label">Quiénes somos</span>
+
+            <h2>Especialistas ficticios en automatización industrial</h2>
+
+            <p>
+              BorjaAutomation es una empresa inventada para una práctica académica.
+              Ofrece soluciones simuladas para mejorar procesos industriales mediante robótica,
+              PLC, SCADA, sensores IoT y mantenimiento industrial.
+            </p>
+
+            <p>
+              Toda la información de esta web es ficticia. No se usan datos personales reales,
+              contraseñas, IPs reales ni documentación industrial privada.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section-padding bg-soft">
+      <div class="container">
+
+        <div class="text-center mb-5">
+          <span class="section-label">Servicios</span>
+          <h2>Servicios industriales</h2>
+          <p class="text-muted">
+            Servicios principales para empresas industriales ficticias.
+          </p>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-3 item-busqueda" data-categoria="servicio" data-texto="plc programacion automatizacion control">
+            <div class="card h-100">
+              <div class="card-icon">PLC</div>
+              <div class="card-body">
+                <h3 class="h5">Programación de PLC</h3>
+                <p>Control de máquinas, sensores, motores y líneas de producción.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 item-busqueda" data-categoria="servicio" data-texto="robot robotica industrial paletizado">
+            <div class="card h-100">
+              <div class="card-icon">🤖</div>
+              <div class="card-body">
+                <h3 class="h5">Robótica industrial</h3>
+                <p>Integración de robots para manipulación, montaje y paletizado.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 item-busqueda" data-categoria="servicio" data-texto="scada supervision alarmas datos">
+            <div class="card h-100">
+              <div class="card-icon">SCADA</div>
+              <div class="card-body">
+                <h3 class="h5">Sistemas SCADA</h3>
+                <p>Supervisión de procesos, alarmas, estados y datos industriales.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3 item-busqueda" data-categoria="servicio" data-texto="iot sensores mantenimiento temperatura vibracion">
+            <div class="card h-100">
+              <div class="card-icon">IoT</div>
+              <div class="card-body">
+                <h3 class="h5">Sensores IoT</h3>
+                <p>Medición ficticia de temperatura, vibración y consumo eléctrico.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="productos" class="section-padding">
+      <div class="container">
+
+        <div class="text-center mb-5">
+          <span class="section-label">Catálogo de compras</span>
+          <h2>Productos y soluciones</h2>
+          <p class="text-muted">
+            Productos ficticios con precios orientativos más realistas para automatización industrial.
+          </p>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4 item-busqueda" data-categoria="producto" data-texto="cuadro control plc compra electrico">
+            <div class="producto-card">
+              <span class="badge-oferta">Más vendido</span>
+              <div class="producto-icon">⚡</div>
+              <h3>Cuadro de control PLC</h3>
+              <p>Sistema ficticio para controlar máquinas, sensores y motores industriales.</p>
+              <p class="precio">1.990€</p>
+              <button class="btn btn-comprar" data-producto="Cuadro de control PLC">
+                Comprar ahora
+              </button>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 item-busqueda" data-categoria="producto" data-texto="robot colaborativo robotica compra paletizado">
+            <div class="producto-card">
+              <span class="badge-oferta oferta-naranja">Oferta</span>
+              <div class="producto-icon">🤖</div>
+              <h3>Robot colaborativo</h3>
+              <p>Robot ficticio para tareas repetitivas, manipulación y paletizado.</p>
+              <p class="precio">24.900€</p>
+              <button class="btn btn-comprar" data-producto="Robot colaborativo">
+                Comprar ahora
+              </button>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 item-busqueda" data-categoria="producto" data-texto="scada panel supervision compra alarmas">
+            <div class="producto-card">
+              <div class="producto-icon">📊</div>
+              <h3>Panel SCADA Pro</h3>
+              <p>Panel ficticio para visualizar producción, alarmas y estados de máquina.</p>
+              <p class="precio">4.950€</p>
+              <button class="btn btn-comprar" data-producto="Panel SCADA Pro">
+                Comprar ahora
+              </button>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 item-busqueda" data-categoria="producto" data-texto="iot sensores temperatura vibracion compra">
+            <div class="producto-card">
+              <div class="producto-icon">📡</div>
+              <h3>Kit de sensores IoT</h3>
+              <p>Pack ficticio para medir temperatura, vibración y consumo eléctrico.</p>
+              <p class="precio">795€</p>
+              <button class="btn btn-comprar" data-producto="Kit de sensores IoT">
+                Comprar ahora
+              </button>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 item-busqueda" data-categoria="producto" data-texto="vision artificial camara calidad compra">
+            <div class="producto-card">
+              <span class="badge-oferta oferta-verde">Nuevo</span>
+              <div class="producto-icon">📷</div>
+              <h3>Cámara de visión artificial</h3>
+              <p>Solución ficticia para revisar piezas y detectar errores de fabricación.</p>
+              <p class="precio">2.850€</p>
+              <button class="btn btn-comprar" data-producto="Cámara de visión artificial">
+                Comprar ahora
+              </button>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 item-busqueda" data-categoria="producto" data-texto="software mantenimiento predictivo compra">
+            <div class="producto-card">
+              <div class="producto-icon">🛠️</div>
+              <h3>Software de mantenimiento</h3>
+              <p>Programa ficticio para controlar averías, revisiones y avisos preventivos.</p>
+              <p class="precio">49€/usuario/mes</p>
+              <button class="btn btn-comprar" data-producto="Software de mantenimiento">
+                Comprar ahora
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="proyectos" class="section-padding bg-soft">
+      <div class="container">
+
+        <div class="text-center mb-5">
+          <span class="section-label">Proyectos</span>
+          <h2>Casos de éxito ficticios</h2>
+          <p class="text-muted">
+            Proyectos inventados para completar la práctica.
+          </p>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-lg-6 item-busqueda" data-categoria="proyecto" data-texto="linea envasado scada digitalizacion alarmas">
+            <div class="proyecto-card">
+              <h3>Digitalización de línea de envasado</h3>
+              <p><strong>Problema:</strong> una línea ficticia tenía paradas frecuentes.</p>
+              <p><strong>Solución:</strong> instalación de un sistema SCADA con alarmas y datos.</p>
+              <p><strong>Resultado:</strong> mejor supervisión y diagnóstico más rápido.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-6 item-busqueda" data-categoria="proyecto" data-texto="celula robotizada robot paletizado cajas">
+            <div class="proyecto-card">
+              <h3>Célula robotizada de paletizado</h3>
+              <p><strong>Problema:</strong> manipulación repetitiva de cajas.</p>
+              <p><strong>Solución:</strong> robot colaborativo con sensores de seguridad.</p>
+              <p><strong>Resultado:</strong> proceso más seguro, rápido y ordenado.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contacto" class="section-padding">
+      <div class="container">
+        <div class="row g-5">
+
+          <div class="col-lg-5">
+            <span class="section-label">Contacto</span>
+            <h2>Solicita información</h2>
+
+            <p>
+              Rellena este formulario para pedir información o presupuesto.
+              El formulario es simulado y no envía datos reales.
+            </p>
+
+            <div class="contacto-box">
+              <p><strong>Correo ficticio:</strong> contacto@borjaautomation.example</p>
+              <p><strong>Teléfono ficticio:</strong> +34 600 000 000</p>
+              <p><strong>Ubicación ficticia:</strong> Polígono Cervera de Pisuerga, España</p>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <form id="contactForm" class="formulario" novalidate>
+              <div class="row g-3">
+
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label">Nombre</label>
+                  <input type="text" id="nombre" class="form-control" required minlength="2">
+                  <div class="invalid-feedback">Escribe un nombre válido.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Correo electrónico</label>
+                  <input type="email" id="email" class="form-control" required>
+                  <div class="invalid-feedback">Escribe un correo válido.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="consulta" class="form-label">Tipo de consulta</label>
+                  <select id="consulta" class="form-select" required>
+                    <option value="">Selecciona una opción</option>
+                    <option>Compra de producto</option>
+                    <option>Programación de PLC</option>
+                    <option>Robótica industrial</option>
+                    <option>SCADA</option>
+                    <option>IoT</option>
+                    <option>Otro</option>
+                  </select>
+                  <div class="invalid-feedback">Selecciona una opción.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea id="mensaje" class="form-control" rows="5" maxlength="400" required></textarea>
+
+                  <div class="d-flex justify-content-between small mt-1 text-muted">
+                    <span>Máximo 400 caracteres</span>
+                    <span id="contador">0/400</span>
+                  </div>
+
+                  <div class="invalid-feedback">Escribe un mensaje.</div>
+                </div>
+
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary btn-lg">
+                    Enviar consulta simulada
+                  </button>
+                </div>
+
+              </div>
+
+              <div id="formAlert" class="alert mt-4 d-none"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container text-center">
+        <p class="mb-0">
+          © 2026 BorjaAutomation. Empresa ficticia creada para una práctica académica.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
